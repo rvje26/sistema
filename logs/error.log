@@ -1,0 +1,795 @@
+[28-Nov-2025 09:39:33 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'eval_user'@'localhost' (using password: YES)
+[28-Nov-2025 09:44:20 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'eval_user'@'localhost' (using password: YES)
+[28-Nov-2025 09:51:22 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'evadoc'@'127.0.0.1' (using password: YES)
+[28-Nov-2025 09:51:28 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'evadoc'@'127.0.0.1' (using password: YES)
+[28-Nov-2025 09:52:21 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'evadoc'@'127.0.0.1' (using password: YES)
+[28-Nov-2025 09:53:16 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'evadoc'@'127.0.0.1' (using password: YES)
+[28-Nov-2025 09:53:18 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'evadoc'@'127.0.0.1' (using password: YES)
+[28-Nov-2025 09:55:21 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'evadoc'@'127.0.0.1' (using password: YES)
+[28-Nov-2025 09:57:17 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'evadoc'@'127.0.0.1' (using password: YES)
+[28-Nov-2025 09:59:39 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'evadoc'@'127.0.0.1' (using password: YES)
+[28-Nov-2025 10:02:22 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'evadoc'@'127.0.0.1' (using password: YES)
+[28-Nov-2025 10:08:23 America/Costa_Rica] Error de conexión a base de datos: SQLSTATE[HY000] [1045] Access denied for user 'evadoc'@'127.0.0.1' (using password: YES)
+[28-Nov-2025 10:10:21 America/Costa_Rica] PHP Parse error:  syntax error, unexpected ')', expecting ';' or ',' in /home/fundepos/www/www/web/sistema-evaluacion/config/database.php on line 130
+[28-Nov-2025 10:13:48 America/Costa_Rica] PHP Parse error:  syntax error, unexpected ')', expecting ';' or ',' in /home/fundepos/www/www/web/sistema-evaluacion/config/database.php on line 130
+[28-Nov-2025 10:37:52 America/Costa_Rica] PHP Warning:  include(../views/header.php): failed to open stream: No such file or directory in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 51
+[28-Nov-2025 10:37:52 America/Costa_Rica] PHP Warning:  include(): Failed opening '../views/header.php' for inclusion (include_path='.:/usr/local/php74/lib/php') in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 51
+[28-Nov-2025 10:37:52 America/Costa_Rica] PHP Warning:  include(../views/footer.php): failed to open stream: No such file or directory in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 461
+[28-Nov-2025 10:37:52 America/Costa_Rica] PHP Warning:  include(): Failed opening '../views/footer.php' for inclusion (include_path='.:/usr/local/php74/lib/php') in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 461
+[28-Nov-2025 10:38:20 America/Costa_Rica] PHP Warning:  include(../views/header.php): failed to open stream: No such file or directory in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 51
+[28-Nov-2025 10:38:20 America/Costa_Rica] PHP Warning:  include(): Failed opening '../views/header.php' for inclusion (include_path='.:/usr/local/php74/lib/php') in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 51
+[28-Nov-2025 10:38:20 America/Costa_Rica] PHP Warning:  include(../views/footer.php): failed to open stream: No such file or directory in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 461
+[28-Nov-2025 10:38:20 America/Costa_Rica] PHP Warning:  include(): Failed opening '../views/footer.php' for inclusion (include_path='.:/usr/local/php74/lib/php') in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 461
+[28-Nov-2025 10:43:10 America/Costa_Rica] PHP Warning:  include(../views/header.php): failed to open stream: No such file or directory in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 51
+[28-Nov-2025 10:43:10 America/Costa_Rica] PHP Warning:  include(): Failed opening '../views/header.php' for inclusion (include_path='.:/usr/local/php74/lib/php') in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 51
+[28-Nov-2025 10:43:10 America/Costa_Rica] PHP Warning:  include(../views/footer.php): failed to open stream: No such file or directory in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 461
+[28-Nov-2025 10:43:10 America/Costa_Rica] PHP Warning:  include(): Failed opening '../views/footer.php' for inclusion (include_path='.:/usr/local/php74/lib/php') in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 461
+[28-Nov-2025 10:50:52 America/Costa_Rica] PHP Fatal error:  Uncaught Error: Class 'SincronizacionController' not found in /home/fundepos/www/www/web/sistema-evaluacion/admin/sincronizar.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/admin/sincronizar.php on line 28
+[28-Nov-2025 11:17:54 America/Costa_Rica] Error en evaluación: SQLSTATE[HY093]: Invalid parameter number
+[28-Nov-2025 13:42:37 America/Costa_Rica] Error al obtener cursos de profesor: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2027-11-21''
+                    ORDER BY c.fecha_inicio DESC' at line 17
+[28-Nov-2025 14:04:40 America/Costa_Rica] PHP Parse error:  syntax error, unexpected '}', expecting end of file in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php on line 339
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 14:11:50 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 14:18:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 14:22:02 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 14:22:45 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 14:54:44 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 154
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 162
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 170
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 178
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 186
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 14:54:47 America/Costa_Rica] PHP Notice:  Trying to access array offset on value of type null in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 194
+[28-Nov-2025 15:15:04 America/Costa_Rica] Error al obtener KPIs: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-28'' AND c.fecha_fin <= ''2025-12-29''' at line 1
+[28-Nov-2025 15:15:04 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-28'' AND c.fecha_fin <= ''2025-12-29''
+                    GROUP BY c.id' at line 22
+[28-Nov-2025 15:15:04 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-28'' AND c.fecha_fin <= ''2025-12-29''' at line 1
+[28-Nov-2025 15:15:20 America/Costa_Rica] Error al obtener KPIs: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-29'' AND c.fecha_fin <= ''2025-12-29''' at line 1
+[28-Nov-2025 15:15:20 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-29'' AND c.fecha_fin <= ''2025-12-29''
+                    GROUP BY c.id' at line 22
+[28-Nov-2025 15:15:20 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-29'' AND c.fecha_fin <= ''2025-12-29''' at line 1
+[28-Nov-2025 15:15:33 America/Costa_Rica] Error al obtener KPIs: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-29''' at line 1
+[28-Nov-2025 15:15:33 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-29''
+                    GROUP BY c.id
+                    ORDER BY c.id' at line 22
+[28-Nov-2025 15:15:33 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-29''' at line 1
+[28-Nov-2025 18:43:47 America/Costa_Rica] Error al obtener KPIs: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 1
+[28-Nov-2025 18:43:47 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''
+                    GROUP BY c.id' at line 22
+[28-Nov-2025 18:43:47 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 1
+[28-Nov-2025 18:52:02 America/Costa_Rica] Error al obtener KPIs: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 1
+[28-Nov-2025 18:52:02 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''
+                    GROUP BY c.id' at line 22
+[28-Nov-2025 18:52:02 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 1
+[28-Nov-2025 18:52:05 America/Costa_Rica] Error al obtener KPIs: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 1
+[28-Nov-2025 18:52:05 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''
+                    GROUP BY c.id' at line 22
+[28-Nov-2025 18:52:05 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 1
+[28-Nov-2025 18:52:33 America/Costa_Rica] Error al obtener KPIs: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 1
+[28-Nov-2025 18:52:33 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''
+                    GROUP BY c.id' at line 22
+[28-Nov-2025 18:52:33 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 1
+[28-Nov-2025 18:52:33 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 139
+[28-Nov-2025 18:53:00 America/Costa_Rica] Error al obtener KPIs: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 1
+[28-Nov-2025 18:53:00 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''
+                    GROUP BY c.id' at line 22
+[28-Nov-2025 18:53:00 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 1
+[28-Nov-2025 18:53:00 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 139
+[28-Nov-2025 18:53:39 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 139
+[28-Nov-2025 18:53:48 America/Costa_Rica] PHP Notice:  Undefined index: rangos_completitud in /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php on line 139
+[28-Nov-2025 18:57:13 America/Costa_Rica] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 9 in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php:293
+Stack trace:
+#0 /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php(293): PDO->query('SELECT \n       ...')
+#1 /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php(45): Estadisticas->obtenerKPIsMejorados(Array)
+#2 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php on line 293
+[28-Nov-2025 18:57:55 America/Costa_Rica] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 9 in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php:293
+Stack trace:
+#0 /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php(293): PDO->query('SELECT \n       ...')
+#1 /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php(45): Estadisticas->obtenerKPIsMejorados(Array)
+#2 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php on line 293
+[28-Nov-2025 18:57:56 America/Costa_Rica] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 9 in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php:293
+Stack trace:
+#0 /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php(293): PDO->query('SELECT \n       ...')
+#1 /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php(45): Estadisticas->obtenerKPIsMejorados(Array)
+#2 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php on line 293
+[28-Nov-2025 18:58:48 America/Costa_Rica] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 9 in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php:293
+Stack trace:
+#0 /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php(293): PDO->query('SELECT \n       ...')
+#1 /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php(45): Estadisticas->obtenerKPIsMejorados(Array)
+#2 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php on line 293
+[28-Nov-2025 19:01:47 America/Costa_Rica] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 9 in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php:293
+Stack trace:
+#0 /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php(293): PDO->query('SELECT \n       ...')
+#1 /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php(45): Estadisticas->obtenerKPIsMejorados(Array)
+#2 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php on line 293
+[28-Nov-2025 19:01:49 America/Costa_Rica] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-27'' AND c.fecha_fin <= ''2025-12-31''' at line 9 in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php:293
+Stack trace:
+#0 /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php(293): PDO->query('SELECT \n       ...')
+#1 /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php(45): Estadisticas->obtenerKPIsMejorados(Array)
+#2 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php on line 293
+[28-Nov-2025 19:02:43 America/Costa_Rica] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '2025-11-26'' AND c.fecha_fin <= ''2025-12-31''' at line 9 in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php:293
+Stack trace:
+#0 /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php(293): PDO->query('SELECT \n       ...')
+#1 /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php(45): Estadisticas->obtenerKPIsMejorados(Array)
+#2 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php on line 293
+[28-Nov-2025 19:07:40 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-27' AND c.fecha_fin <= '2025-12-31'
+           ' at line 22
+[28-Nov-2025 19:07:40 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-27' AND c.fecha_fin <= '2025-12-31'' at line 1
+[28-Nov-2025 19:16:34 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE (c.fecha_fin >= '2025-11-27' AND c.fecha_inicio <= '2025-12-31')
+         ' at line 22
+[28-Nov-2025 19:16:34 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE (c.fecha_fin >= '2025-11-27' AND c.fecha_inicio <= '2025-12-31')' at line 1
+[28-Nov-2025 19:16:46 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE (c.fecha_fin >= '2025-11-27' AND c.fecha_inicio <= '2025-12-31')
+         ' at line 22
+[28-Nov-2025 19:16:46 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE (c.fecha_fin >= '2025-11-27' AND c.fecha_inicio <= '2025-12-31')' at line 1
+[28-Nov-2025 19:16:54 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE (c.fecha_fin >= '2025-11-27' AND c.fecha_inicio <= '2025-12-31')
+         ' at line 22
+[28-Nov-2025 19:16:54 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE (c.fecha_fin >= '2025-11-27' AND c.fecha_inicio <= '2025-12-31')' at line 1
+[28-Nov-2025 19:20:55 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-27' AND c.fecha_fin <= '2025-12-31'
+           ' at line 22
+[28-Nov-2025 19:20:55 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-27' AND c.fecha_fin <= '2025-12-31'' at line 1
+[28-Nov-2025 19:21:07 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+           ' at line 22
+[28-Nov-2025 19:21:07 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'' at line 1
+[28-Nov-2025 19:21:19 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+           ' at line 22
+[28-Nov-2025 19:21:19 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'' at line 1
+[28-Nov-2025 19:22:03 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+           ' at line 22
+[28-Nov-2025 19:22:03 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'' at line 1
+[28-Nov-2025 19:22:07 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+           ' at line 22
+[28-Nov-2025 19:22:07 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'' at line 1
+[28-Nov-2025 19:25:40 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+           ' at line 22
+[28-Nov-2025 19:25:40 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'' at line 1
+[28-Nov-2025 19:28:39 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:28:39 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:28:39 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:28:39 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:28:39 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:28:39 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:28:39 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:28:39 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:28:39 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:28:39 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:28:39 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:28:39 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:29:01 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:29:01 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:29:01 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:29:01 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:29:01 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:29:01 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:29:01 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:29:01 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:29:01 America/Costa_Rica] Error al obtener cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+           ' at line 22
+[28-Nov-2025 19:29:01 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:29:01 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:29:01 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:29:01 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:29:01 America/Costa_Rica] Error al contar cursos: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'' at line 1
+[28-Nov-2025 19:30:31 America/Costa_Rica] PHP Parse error:  syntax error, unexpected '$cursos' (T_VARIABLE), expecting function (T_FUNCTION) or const (T_CONST) in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php on line 140
+[28-Nov-2025 19:35:18 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:35:18 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:35:18 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:35:18 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:35:18 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:35:18 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:35:18 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:35:18 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:35:18 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:35:18 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:35:18 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:35:18 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:35:27 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:35:27 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:35:27 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:35:27 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:35:27 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:35:27 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:35:27 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:35:27 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:35:27 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:35:27 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:35:27 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:35:27 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:37:01 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:37:01 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:37:01 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:37:01 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:37:01 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:37:01 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:37:01 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:37:01 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:37:01 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:37:01 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:37:01 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:37:01 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:38:49 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:38:49 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:38:49 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:38:49 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:39:09 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:39:09 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-09-01
+    [fecha_fin] => 2025-09-30
+)
+
+[28-Nov-2025 19:39:09 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-09-01'
+    [1] => c.fecha_fin <= '2025-09-30'
+)
+
+[28-Nov-2025 19:39:09 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-09-01' AND c.fecha_fin <= '2025-09-30'
+[28-Nov-2025 19:39:17 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:39:17 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:39:17 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:39:17 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:39:31 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:39:31 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:39:31 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:39:31 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:39:31 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:39:31 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:39:31 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:39:31 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:39:31 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:39:31 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:39:31 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:39:31 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:39:56 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:39:56 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:39:56 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:39:56 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:39:56 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:39:56 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:39:56 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:39:56 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:39:56 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:39:56 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:39:56 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:39:56 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:40:00 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:40:00 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:40:00 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:40:00 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:40:00 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:40:00 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:40:00 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:40:00 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:40:00 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:40:00 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:40:00 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:40:00 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:44:25 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:44:25 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:44:25 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:44:25 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:44:25 America/Costa_Rica] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'' at line 44 in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php:376
+Stack trace:
+#0 /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php(376): PDO->query('SELECT \n       ...')
+#1 /home/fundepos/www/www/web/sistema-evaluacion/admin/dashboard.php(45): Estadisticas->obtenerKPIsMejorados(Array)
+#2 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/models/Estadisticas.php on line 376
+[28-Nov-2025 19:45:21 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:45:21 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:45:21 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:45:21 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:45:21 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:45:21 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:45:21 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:45:21 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:45:21 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:45:21 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:45:21 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:45:21 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:47:45 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:47:45 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:47:45 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:47:45 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:47:45 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:47:45 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:47:45 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:47:45 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:47:45 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:47:45 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:47:45 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:47:45 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:48:03 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:48:03 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:48:03 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:48:03 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:48:03 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:48:03 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:48:03 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:48:03 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:48:03 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:48:03 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:48:03 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:48:03 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:48:22 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:48:22 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:48:22 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:48:22 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:48:22 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:48:22 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:48:22 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:48:22 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:48:22 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:48:22 America/Costa_Rica] Filtros recibidos: Array
+(
+    [fecha_inicio] => 2025-11-26
+    [fecha_fin] => 2025-12-31
+)
+
+[28-Nov-2025 19:48:22 America/Costa_Rica] Conditions: Array
+(
+    [0] => c.fecha_inicio >= '2025-11-26'
+    [1] => c.fecha_fin <= '2025-12-31'
+)
+
+[28-Nov-2025 19:48:22 America/Costa_Rica] WHERE generado: WHERE c.fecha_inicio >= '2025-11-26' AND c.fecha_fin <= '2025-12-31'
+[28-Nov-2025 19:48:25 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:48:25 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:48:25 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:48:25 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:48:25 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:48:25 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:48:25 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:48:25 America/Costa_Rica] WHERE generado: 
+[28-Nov-2025 19:48:25 America/Costa_Rica] === DEBUG FILTROS ===
+[28-Nov-2025 19:48:25 America/Costa_Rica] Filtros recibidos: Array
+(
+)
+
+[28-Nov-2025 19:48:25 America/Costa_Rica] Conditions: Array
+(
+)
+
+[28-Nov-2025 19:48:25 America/Costa_Rica] WHERE generado: 
+[30-Nov-2025 07:54:08 America/Costa_Rica] PHP Fatal error:  Uncaught Error: Call to undefined method Session::verificar() in /home/fundepos/www/www/web/sistema-evaluacion/facturas/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/facturas/index.php on line 14
+[30-Nov-2025 07:54:35 America/Costa_Rica] PHP Fatal error:  Uncaught Error: Call to undefined method Session::verificar() in /home/fundepos/www/www/web/sistema-evaluacion/facturas/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/facturas/index.php on line 14
+[30-Nov-2025 14:56:27 America/Costa_Rica] PHP Fatal error:  Uncaught Error: Call to undefined method Session::verificar() in /home/fundepos/www/www/web/sistema-evaluacion/facturas/registrar.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/facturas/registrar.php on line 16
+[30-Nov-2025 14:56:30 America/Costa_Rica] PHP Fatal error:  Uncaught Error: Call to undefined method Session::verificar() in /home/fundepos/www/www/web/sistema-evaluacion/facturas/listado.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/facturas/listado.php on line 15
+[30-Nov-2025 15:07:32 America/Costa_Rica] Error buscando cursos: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pc.correo' in 'field list'
+[30-Nov-2025 15:09:27 America/Costa_Rica] PHP Fatal error:  Uncaught Error: Call to undefined method Session::verificar() in /home/fundepos/www/www/web/sistema-evaluacion/facturas/listado.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/facturas/listado.php on line 15
+[30-Nov-2025 15:09:30 America/Costa_Rica] PHP Fatal error:  Uncaught Error: Call to undefined method Session::verificar() in /home/fundepos/www/www/web/sistema-evaluacion/facturas/listado.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/facturas/listado.php on line 15
+[30-Nov-2025 15:11:21 America/Costa_Rica] Error buscando cursos: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pc.correo' in 'field list'
+[30-Nov-2025 15:15:29 America/Costa_Rica] Error buscando cursos: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pc.correo' in 'field list'
+[30-Nov-2025 15:15:32 America/Costa_Rica] Error buscando cursos: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pc.correo' in 'field list'
+[30-Nov-2025 15:15:34 America/Costa_Rica] Error buscando cursos: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pc.correo' in 'field list'
+[30-Nov-2025 15:15:35 America/Costa_Rica] Error buscando cursos: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pc.correo' in 'field list'
+[30-Nov-2025 15:17:07 America/Costa_Rica] Error buscando cursos: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pc.correo' in 'field list'
+[30-Nov-2025 15:18:27 America/Costa_Rica] PHP Fatal error:  Uncaught Error: Call to undefined method Session::verificar() in /home/fundepos/www/www/web/sistema-evaluacion/facturas/listado.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/facturas/listado.php on line 15
+[30-Nov-2025 19:29:05 America/Costa_Rica] Error buscando cursos: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pc.correo' in 'field list'
+[30-Nov-2025 19:40:31 America/Costa_Rica] PHP Fatal error:  Uncaught Error: Call to undefined method Session::verificar() in /home/fundepos/www/www/web/sistema-evaluacion/facturas/listado.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/facturas/listado.php on line 15
+[30-Nov-2025 21:24:56 America/Costa_Rica] PHP Fatal error:  Uncaught Error: Call to undefined method Session::verificar() in /home/fundepos/www/www/web/sistema-evaluacion/facturas/detalle.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/facturas/detalle.php on line 15
+[30-Nov-2025 22:26:19 America/Costa_Rica] PHP Fatal error:  Uncaught Error: Call to undefined method Session::verificar() in /home/fundepos/www/www/web/sistema-evaluacion/facturas/detalle.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/fundepos/www/www/web/sistema-evaluacion/facturas/detalle.php on line 15

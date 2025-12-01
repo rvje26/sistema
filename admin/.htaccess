@@ -1,0 +1,14 @@
+# Proteger carpeta de administración
+<Files ~ "^\.">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Prevenir listado de directorios
+Options -Indexes
+
+# Protección adicional
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /sistema-evaluacion/admin/
+</IfModule>
